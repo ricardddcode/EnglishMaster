@@ -1,0 +1,29 @@
+# dependencies
+node_modules/
+
+# build outputs
+dist/
+build/
+.tmp/
+.cache/
+.vite/
+coverage/
+
+# env / secrets
+.env
+.env.*
+!.env.example
+
+# supabase / local config (common names)
+supabase/config.toml
+supabase/credentials*
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+
+
